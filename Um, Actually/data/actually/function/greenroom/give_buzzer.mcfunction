@@ -1,0 +1,3 @@
+give @a[tag=player_1] minecraft:copper_nugget[minecraft:custom_name="P1 Buzzer",minecraft:consumable={consume_seconds:1000000000},minecraft:custom_data={player:one}]
+give @a[tag=player_2] minecraft:copper_nugget[minecraft:custom_name="P2 Buzzer",minecraft:consumable={consume_seconds:1000000000},minecraft:custom_data={player:two}]
+give @a[tag=player_3] minecraft:copper_nugget[minecraft:custom_name="P3 Buzzer",minecraft:consumable={consume_seconds:1000000000},minecraft:custom_data={player:three}]

@@ -1,0 +1,18 @@
+{
+    "criteria": {
+      "using_item": {
+        "trigger": "minecraft:using_item",
+        "conditions": {
+          "item": {
+            "items": "minecraft:paper",
+            "predicates": {
+              "minecraft:custom_data": "{reset:true}"
+            }
+          }
+        }
+      }
+    },
+    "rewards": {
+      "function": "actually:buzzer/reset"
+    }
+  }

@@ -1,0 +1,1 @@
+scoreboard players set question question_number 0

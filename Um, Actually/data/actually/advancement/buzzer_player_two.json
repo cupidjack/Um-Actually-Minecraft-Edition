@@ -1,0 +1,18 @@
+{
+    "criteria": {
+      "using_item": {
+        "trigger": "minecraft:using_item",
+        "conditions": {
+          "item": {
+            "items": "minecraft:paper",
+            "predicates": {
+              "minecraft:custom_data": "{player:two}"
+            }
+          }
+        }
+      }
+    },
+    "rewards": {
+      "function": "actually:buzzer/player_two"
+    }
+  }

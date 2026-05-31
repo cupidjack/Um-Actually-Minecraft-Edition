@@ -1,0 +1,18 @@
+{
+    "criteria": {
+      "using_item": {
+        "trigger": "minecraft:using_item",
+        "conditions": {
+          "item": {
+            "items": "minecraft:paper",
+            "predicates": {
+              "minecraft:custom_data": "{points:menu}"
+            }
+          }
+        }
+      }
+    },
+    "rewards": {
+      "function": "actually:points_new/menu"
+    }
+  }
